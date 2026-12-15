@@ -7,7 +7,7 @@ strength (RS)** - against the S&P 500 and against their own sector.
 > Educational project. Not investment advice. A high score is a filter for further
 > research, not a buy signal.
 
-![Example chart](docs/example_chart.png)
+![Example chart](RS_2026-12-15.png)
 
 ## What it does
 
